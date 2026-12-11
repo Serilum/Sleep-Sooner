@@ -1,6 +1,6 @@
 package com.serilum.sleepsooner;
 
-import com.natamus.collective.config.GenerateJSONFiles;
+import com.serilum.collective.config.GenerateJSONFiles;
 import com.serilum.sleepsooner.config.ConfigHandler;
 import com.serilum.sleepsooner.util.Reference;
 

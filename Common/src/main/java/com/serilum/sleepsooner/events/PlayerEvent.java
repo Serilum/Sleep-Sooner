@@ -1,8 +1,8 @@
 package com.serilum.sleepsooner.events;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.sleepsooner.config.ConfigHandler;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;

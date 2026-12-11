@@ -1,7 +1,7 @@
 package com.serilum.sleepsooner;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.sleepsooner.forge.config.IntegrateForgeConfig;
 import com.serilum.sleepsooner.forge.events.ForgePlayerEvent;
 import com.serilum.sleepsooner.util.Reference;

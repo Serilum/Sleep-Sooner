@@ -1,8 +1,8 @@
 package com.serilum.sleepsooner.config;
 
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.config.DuskConfigMod;
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfigMod;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.sleepsooner.util.Reference;
 
 import java.util.Arrays;
