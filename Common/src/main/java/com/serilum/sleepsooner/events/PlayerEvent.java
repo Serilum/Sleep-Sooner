@@ -24,7 +24,11 @@ public class PlayerEvent {
 		if (!(block instanceof BedBlock)) {
 			return true;
 		}
-		
+
+		if (level.isThundering()) {
+			return true;
+		}
+
 		int sleepTime = ConfigHandler.whenSleepIsPossibleInTicks;
 		int worldTime = WorldFunctions.getWorldTime((ServerLevel)level);
 		
