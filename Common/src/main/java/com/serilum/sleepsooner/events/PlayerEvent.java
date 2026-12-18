@@ -24,13 +24,14 @@ public class PlayerEvent {
 		if (!(block instanceof BedBlock)) {
 			return true;
 		}
-		
+
+		if (level.isThundering()) {
+			return true;
+		}
+
 		int sleeptime = ConfigHandler.whenSleepIsPossibleInTicks;
-		
-		int currenttime = (int)level.getDayTime();
-		int days = (int)Math.floor((double)currenttime/24000);
-		int daytime = currenttime - (days*24000);
-		
+		int daytime = (int)(level.getDayTime() % 24000L);
+				
 		if (sleeptime > 12540) {
 			if (daytime > 12540 && daytime < sleeptime) {
 				MessageFunctions.sendTranslatableMessage(player, "collective.sleepsooner.message.tooearlysleep", ChatFormatting.DARK_GREEN);
